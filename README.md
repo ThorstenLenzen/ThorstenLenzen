@@ -32,5 +32,3 @@ GitHub is only a side stage for me. Most of my work lives on GitLab, so come and
 <img src="icons/envelope.svg" width="16" height="16" alt=""> [thorsten.lenzen@outlook.com](mailto:thorsten.lenzen@outlook.com)
 
 <img src="icons/phone.svg" width="16" height="16" alt=""> +49 173 296 555 0
-
-<sub>Icons: <a href="https://fontawesome.com">Font Awesome Free</a> (CC BY 4.0)</sub>
