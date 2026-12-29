@@ -1,6 +1,6 @@
 ## Thorsten Lenzen
 
-**Freelance Software Architect & Application Security Specialist**
+**Freelance Software Architect & Application Security Specialist**<br>
 25+ years · .NET/C# · Python · Angular · DevSecOps · OWASP
 
 I help companies design, develop and secure demanding enterprise applications. Based in Krefeld, Germany, available for freelance projects (remote, hybrid or on-site in NRW).
